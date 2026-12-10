@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crumpet</title>
+<meta name="description" content="Crumpet: free programs for finding, installing and using software on every screen you own. Crumpet Store, Crumpet Fetch and Crumpet Browser.">
+<link rel="icon" href="img/crumpet-mark.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<meta property="og:title" content="Crumpet">
+<meta property="og:description" content="Software for every screen you own, found and installed the plain way.">
+<meta property="og:image" content="https://oncrumpet.github.io/img/social.png">
+<style>
+:root{--ink:#2d2d2d;--mute:#5c5752;--soft:#fff3ea;--cream:#ffe3c8;--rule:#efe4da;--apricot:#ffa66b;--link:#30539a}
+*{box-sizing:border-box}
+html{background:#fff}
+body{margin:0;color:var(--ink);background:#fff;font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}
+.in{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--soft);padding:56px 0 64px}
+header img.lockup{width:min(320px,70vw);height:auto;display:block}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.15;margin:28px 0 12px;letter-spacing:-.01em;max-width:24ch;text-wrap:balance}
+header p{color:var(--mute);margin:0;max-width:40em}
+main.in{padding-top:48px;padding-bottom:24px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.app{border:1px solid var(--rule);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.app img{width:72px;height:72px}
+.app h2{margin:6px 0 0;font-size:22px}
+.app p{margin:0;color:var(--mute)}
+.app .go{margin-top:auto;padding-top:8px;font-weight:600}
+.app .go a{text-decoration:none}
+.app .go a:hover{text-decoration:underline}
+h3{margin:44px 0 10px;font-size:20px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:0;margin:0;list-style:none}
+.facts li{background:var(--soft);border-radius:14px;padding:14px 16px}
+.facts b{display:block}
+footer{border-top:1px solid var(--rule);margin-top:48px;padding:20px 0 40px;color:var(--mute);font-size:15px}
+:focus-visible{outline:3px solid var(--apricot);outline-offset:2px}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <img class="lockup" src="img/crumpet-lockup.png" width="520" height="140" alt="crumpet">
+  <h1>Software for every screen you own, found and installed the plain way.</h1>
+  <p>Free programs for finding, installing and using software on a computer, a phone and a TV. No accounts, no servers of their own, no tracking, and a plain word on how far each source can be trusted.</p>
+</div></header>
+<main class="in">
+  <div class="apps">
+    <section class="app">
+      <img src="img/store.png" alt="">
+      <h2>Crumpet Store</h2>
+      <p>An app store that only shows what runs on your device: GitHub, package managers, Steam, GOG, Flathub and developers' own release pages, in one place. Linux, Windows, macOS and Android.</p>
+      <p class="go"><a href="https://github.com/OnCrumpet/Crumpet-Store/releases/latest">Download</a> · <a href="https://github.com/OnCrumpet/Crumpet-Store">Source</a></p>
+    </section>
+    <section class="app">
+      <img src="img/fetch.png" alt="">
+      <h2>Crumpet Fetch</h2>
+      <p>The engine behind the Store, on its own so that anyone can build a client of their own: it knows the device, finds what fits it, and installs it. A Rust library and a command.</p>
+      <p class="go"><a href="https://github.com/OnCrumpet/Crumpet-Fetch">Source and guide</a></p>
+    </section>
+    <section class="app">
+      <img src="img/browser.png" alt="">
+      <h2>Crumpet Browser</h2>
+      <p>A web browser for the TV, driven by a remote or a game controller. Today it is Longboard, and it joins Crumpet under this name.</p>
+      <p class="go"><a href="https://github.com/AndrewGBest/Longboard">Longboard</a></p>
+    </section>
+  </div>
+  <h3>What they hold to</h3>
+  <ul class="facts">
+    <li><b>Only what runs</b>A store shows what works on the device in front of you, and says why when something does not.</li>
+    <li><b>Plain about trust</b>Every source says how it checks what it offers: reviewed, sandboxed, signed, or none of these.</li>
+    <li><b>Nothing to sign up for</b>No account, no server of ours in between, nothing about you sent anywhere.</li>
+    <li><b>Free software</b>All of it under the GPL&#8209;3.0, made in the open on GitHub.</li>
+  </ul>
+</main>
+<footer class="in">
+  <p>Crumpet is made in the open at <a href="https://github.com/OnCrumpet">github.com/OnCrumpet</a>. This page uses no cookies and fetches nothing from anyone but GitHub, which hosts it.</p>
+</footer>
+</body>
+</html>
