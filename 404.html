@@ -32,12 +32,19 @@ h3{margin:44px 0 10px;font-size:20px}
 footer{border-top:1px solid var(--rule);margin-top:48px;padding:20px 0 40px;color:var(--mute);font-size:15px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 </style>
+<script>
+// Crumpet Store's pages moved to Crumpet Market's when the repository was renamed: go on
+// to the same page there, with what follows the "#" (the TV's sign-in page needs it).
+if (location.pathname.indexOf("/Crumpet-Store/") === 0) {
+  location.replace("/Crumpet-Market/" + location.pathname.slice("/Crumpet-Store/".length) + location.search + location.hash);
+}
+</script>
 </head>
 <body>
 <header><div class="in">
   <a href="/"><img class="lockup" src="/img/crumpet-lockup.png" width="520" height="140" alt="crumpet"></a>
   <h1>That page is not here.</h1>
-  <p>It may have moved when Bilby became Crumpet Store and Longboard became Crumpet Browser. <a href="/">Crumpet's front page</a> has all three programs, and <a href="https://github.com/OnCrumpet">github.com/OnCrumpet</a> has everything else.</p>
+  <p>It may have moved when Bilby became Crumpet Store, then Crumpet Market, and Longboard became Crumpet Browser. <a href="/">Crumpet's front page</a> has all three programs, and <a href="https://github.com/OnCrumpet">github.com/OnCrumpet</a> has everything else.</p>
 </div></header>
 </body>
 </html>
